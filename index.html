@@ -13,8 +13,10 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
-<meta name="description" content="White Compass LLC — trailer & equipment rentals in Oxford & Covington, GA. 6×12 utility trailer $80/day, root grapple attachment $150/day, 53′ storage trailer $350/mo delivered. Book online or call or text (678) 532-0850." />
-<link rel="icon" href="data:," />
+<meta name="description" content="White Compass LLC — trailer & equipment rentals in Oxford & Covington, GA. 6×12 utility trailer $80/day, root grapple attachment $150/day, plate compactor $50/day, 53′ storage trailer $350/mo delivered. Book online or call or text (678) 532-0850." />
+<link rel="icon" type="image/svg+xml" href="favicon.svg" />
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
 <title>White Compass LLC — Trailer &amp; Equipment Rentals · Oxford, GA</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -273,10 +275,11 @@
     <div class="wrap hero-grid">
       <div>
         <h1>Need to haul it, clear it,<br />or store it? <span class="accent">Rent it here.</span></h1>
-        <p class="lede">White Compass LLC rents trailers and equipment out of Oxford, Georgia — a 2026 6×12 utility trailer, a root grapple attachment, and a 53′ storage trailer we deliver to your site. Browse the fleet, price it, and book online in a couple of minutes.</p>
+        <p class="lede">White Compass LLC rents trailers and equipment out of Oxford, Georgia — a 2026 6×12 utility trailer, a root grapple attachment, a plate compactor, and a 53′ storage trailer we deliver to your site. Browse the fleet, price it, and book online in a couple of minutes.</p>
         <div class="price-line">
           <span class="rate-chip"><b>$80/day</b> · 6×12 utility trailer</span>
           <span class="rate-chip"><b>$150/day</b> · root grapple</span>
+          <span class="rate-chip"><b>$50/day</b> · plate compactor</span>
           <span class="rate-chip"><b>$350/mo</b> · 53′ storage trailer</span>
         </div>
         <div class="hero-ctas">
@@ -338,7 +341,7 @@
         <p>What's on the yard and ready to rent. Every rental books the same way — tap any piece of equipment to start a booking, or use the form below.</p>
       </div>
       <div class="fleet-grid" id="fleetGrid"></div>
-      <noscript><p style="color:var(--ink-2)">Our rentals: the 2026 Max Built 6×12 utility trailer at $80/day, a root grapple attachment at $150/day, and a 53′ storage trailer at $350/mo — call or text (678) 532-0850 to book.</p></noscript>
+      <noscript><p style="color:var(--ink-2)">Our rentals: the 2026 Max Built 6×12 utility trailer at $80/day, a root grapple attachment at $150/day, a plate compactor at $50/day, and a 53′ storage trailer at $350/mo — call or text (678) 532-0850 to book.</p></noscript>
     </div>
   </section>
 
@@ -551,7 +554,7 @@
             <h4>Rental terms — the short version</h4>
             <ul>
               <li>You're responsible for any damage while the equipment is in your care. Return it clean and on time — call before it's due if you need more time.</li>
-              <li>Day-rate rentals are paid at pickup. Root grapple: $80 refundable deposit, returned when the grapple comes back in good shape. Keep trailer loads under the rated payload.</li>
+              <li>Day-rate rentals are paid at pickup. Root grapple: $80 refundable deposit, plate compactor: $100 refundable deposit — returned when the equipment comes back in good shape. Keep trailer loads under the rated payload.</li>
               <li>Storage trailer: first month + delivery are due before it moves, plus a $250 refundable damage deposit on direct rentals. It's storage only — it stays parked where we spot it, no road use. You insure what's inside and lock it with your own lock.</li>
             </ul>
           </div>
@@ -586,7 +589,7 @@
       <div class="faq">
         <details>
           <summary>What trailers and equipment do you rent?</summary>
-          <div class="a">Three rentals right now: our 2026 Max Built 6×12 utility trailer at $80/day, a root grapple attachment at $150/day, and a 53′ dry van storage trailer at $350/mo, delivered to your site. The <a href="#fleet">fleet section</a> above shows them all, and every one books through the same <a href="#book">booking form</a>.</div>
+          <div class="a">Four rentals right now: our 2026 Max Built 6×12 utility trailer at $80/day, a root grapple attachment at $150/day, a plate compactor at $50/day (or $200/week), and a 53′ dry van storage trailer at $350/mo, delivered to your site. The <a href="#fleet">fleet section</a> above shows them all, and every one books through the same <a href="#book">booking form</a>.</div>
         </details>
         <details>
           <summary>How does booking online work?</summary>
@@ -594,7 +597,7 @@
         </details>
         <details>
           <summary>How much is it, really?</summary>
-          <div class="a">The 6×12 is $80 per day, flat — same price on weekdays and weekends. The root grapple is $150/day plus an $80 refundable deposit. The storage trailer is $350/month plus $500 delivery each way, with a $250 refundable damage deposit on direct rentals. Book the 6×12 direct, through this site, or through Facebook Marketplace and there's no deposit; Towlos bookings carry a $150 deposit because that's the platform's minimum, held by Towlos, not us.</div>
+          <div class="a">The 6×12 is $80 per day, flat — same price on weekdays and weekends. The root grapple is $150/day plus an $80 refundable deposit. The plate compactor is $50/day or $200/week plus a $100 refundable deposit. The storage trailer is $350/month plus $500 delivery each way, with a $250 refundable damage deposit on direct rentals. Book the 6×12 direct, through this site, or through Facebook Marketplace and there's no deposit; Towlos bookings carry a $150 deposit because that's the platform's minimum, held by Towlos, not us.</div>
         </details>
         <details>
           <summary>What can I haul on the 6×12?</summary>
@@ -711,6 +714,21 @@
       specsAnchor: "#grapple"
     },
     {
+      id: "plate-compactor",
+      name: "Plate Compactor",
+      shortName: "Plate Compactor",
+      rate: 50,
+      weeklyRate: 200,
+      per: "day",
+      billing: "day",
+      deposit: 100,
+      status: "available",
+      desc: "Powerhorse plate compactor (212cc, 7 HP) putting out 3,950 lbs of compaction force — driveways, patios, pavers, and pad prep for sheds and shops.",
+      specs: [["Compaction force", "3,950 lbs"], ["Plate", "21.5″ × 17.7″"], ["Rate", "$50/day · $200/week"], ["Deposit", "$100 refundable"]],
+      image: "images/plate-compactor.jpg",
+      imageAlt: "Powerhorse plate compactor ready to rent at our Oxford yard"
+    },
+    {
       id: "storage-van",
       name: "53′ Dry Van Storage Trailer",
       shortName: "53′ Storage Trailer",
@@ -739,6 +757,13 @@
   var SAM_PHONE_SMS = "+16785320850";
 
   function money(n){ return "$" + n.toLocaleString("en-US"); }
+  function rentalFor(item, d){
+    if (item.weeklyRate){
+      var w = Math.floor(d / 7), r = d % 7;
+      return w * item.weeklyRate + Math.min(r * item.rate, item.weeklyRate);
+    }
+    return d * item.rate;
+  }
   function byId(id){ for (var i = 0; i < EQUIPMENT.length; i++){ if (EQUIPMENT[i].id === id) return EQUIPMENT[i]; } return EQUIPMENT[0]; }
   function fmtDate(v){
     if (!v) return "";
@@ -902,7 +927,7 @@
     var item = byId(calcEquip.value);
     var rate = item.rate || 0;
     var d = parseInt(daysRange.value, 10);
-    var rent = d * rate;
+    var rent = rentalFor(item, d);
     var dep = 0, note;
     if (item.id === "utility-6x12"){
       dep = routes[route].dep;
@@ -951,7 +976,7 @@
     }
     if (!d) return null;
     var dep = item.deposit || 0;
-    var tot = d * item.rate + dep;
+    var tot = rentalFor(item, d) + dep;
     if (dep){
       return { total: tot, text: money(tot) + " due at pickup (" + d + (d === 1 ? " day" : " days") + " × " + money(item.rate) + " + " + money(dep) + " refundable deposit)" };
     }
@@ -976,7 +1001,9 @@
       return;
     }
     var est = estimateFor(item, d);
-    estLabel.textContent = "Estimated total — " + d + (d === 1 ? " day" : " days") + " × " + money(item.rate) + " (" + item.shortName + ")" + (item.deposit ? " + " + money(item.deposit) + " refundable deposit" : "");
+    estLabel.textContent = item.weeklyRate
+      ? "Estimated total — " + d + (d === 1 ? " day" : " days") + " at " + money(item.rate) + "/day or " + money(item.weeklyRate) + "/week (" + item.shortName + ")" + (item.deposit ? " + " + money(item.deposit) + " refundable deposit" : "")
+      : "Estimated total — " + d + (d === 1 ? " day" : " days") + " × " + money(item.rate) + " (" + item.shortName + ")" + (item.deposit ? " + " + money(item.deposit) + " refundable deposit" : "");
     estTotal.textContent = money(est.total);
   }
   bStart.addEventListener("change", renderEstimate);
